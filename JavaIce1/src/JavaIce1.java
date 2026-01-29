@@ -43,7 +43,9 @@ public class JavaIce1 {
     final String MY_FAV_QUOTE = "I and my Father are One - Jesus Christ (John 10:30)";
 
     //Final output message displaying all user inserted data, quote, and a meaningful message for the random number
+    System.out.printf("Your name is %s with the banner ID %d", userName, bannerID);
+    System.out.printf("\nI believe in God, my favorite quote inspired by my faith is %s", MY_FAV_QUOTE);
+    System.out.printf("\nDid you know the number you entered: %f is also my favorite number?", numericInput);
 
-    
   }
 }
