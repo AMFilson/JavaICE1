@@ -1,3 +1,4 @@
+// Importing scanner tool
 import java.util.Scanner;
 
 /**
@@ -6,8 +7,6 @@ import java.util.Scanner;
  * Date: Jan 29th 2026
  * Desc: An exercise exploring and applying the variety of skills so far learned in OOP
  */
-// Importing scanner tool
-import java.util.Scanner;
 
 public class JavaIce1 {
   public static void main(String[] args){
@@ -44,8 +43,8 @@ public class JavaIce1 {
 
     //Final output message displaying all user inserted data, quote, and a meaningful message for the random number
     System.out.printf("Your name is %s with the banner ID %d", userName, bannerID);
-    System.out.printf("\nI believe in God, my favorite quote inspired by my faith is %s", MY_FAV_QUOTE);
-    System.out.printf("\nDid you know the number you entered: %f is also my favorite number?", numericInput);
+    System.out.printf("\nI believe in God, my favorite quote inspired by my faith is, '%s'", MY_FAV_QUOTE);
+    System.out.printf("\nDid you know the number you entered: %.2f is also my favorite number?", numericInput);
 
   }
 }
